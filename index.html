@@ -38,7 +38,13 @@
     font-size:.88rem; text-align:center; cursor:pointer; background:#fcfdfe;
   }
   .likert input{margin-right:.35rem;}
-  .likert label:has(input:checked){background:var(--accent-soft); border-color:var(--accent); font-weight:bold;}
+  .ynm{display:flex; gap:.4rem; flex-wrap:wrap; margin:.2rem 0 .3rem;}
+  .ynm label{
+    border:1px solid var(--line); border-radius:6px; padding:.35rem 1rem;
+    font-size:.88rem; cursor:pointer; background:#fcfdfe;
+  }
+  .ynm input{margin-right:.35rem;}
+  .likert label:has(input:checked), .ynm label:has(input:checked){background:var(--accent-soft); border-color:var(--accent); font-weight:bold;}
   .req{color:#b3392f;}
   button{
     display:block; width:100%; background:var(--accent); color:#fff; border:none; border-radius:8px;
@@ -102,19 +108,35 @@
         <label class="qt">2. À votre avis, quelles sont les principales raisons qui poussent la BAM à explorer le projet de la MNBC (e-Dirham)&nbsp;?</label>
         <div class="subq">
           <label class="qt">La modernisation du système de paiement&nbsp;?</label>
-          <textarea class="small" name="A1_Q2a_Modernisation"></textarea>
+          <div class="ynm">
+            <label><input type="radio" name="A1_Q2a_Modernisation" value="Oui">Oui</label>
+            <label><input type="radio" name="A1_Q2a_Modernisation" value="Non">Non</label>
+            <label><input type="radio" name="A1_Q2a_Modernisation" value="Peut-être">Peut-être</label>
+          </div>
         </div>
         <div class="subq">
           <label class="qt">La réduction des coûts des transactions&nbsp;?</label>
-          <textarea class="small" name="A1_Q2b_Reduction_couts"></textarea>
+          <div class="ynm">
+            <label><input type="radio" name="A1_Q2b_Reduction_couts" value="Oui">Oui</label>
+            <label><input type="radio" name="A1_Q2b_Reduction_couts" value="Non">Non</label>
+            <label><input type="radio" name="A1_Q2b_Reduction_couts" value="Peut-être">Peut-être</label>
+          </div>
         </div>
         <div class="subq">
           <label class="qt">L'encadrement des flux&nbsp;?</label>
-          <textarea class="small" name="A1_Q2c_Encadrement_flux"></textarea>
+          <div class="ynm">
+            <label><input type="radio" name="A1_Q2c_Encadrement_flux" value="Oui">Oui</label>
+            <label><input type="radio" name="A1_Q2c_Encadrement_flux" value="Non">Non</label>
+            <label><input type="radio" name="A1_Q2c_Encadrement_flux" value="Peut-être">Peut-être</label>
+          </div>
         </div>
         <div class="subq">
           <label class="qt">Faire face à la concurrence des cryptoactifs&nbsp;?</label>
-          <textarea class="small" name="A1_Q2d_Concurrence_cryptoactifs"></textarea>
+          <div class="ynm">
+            <label><input type="radio" name="A1_Q2d_Concurrence_cryptoactifs" value="Oui">Oui</label>
+            <label><input type="radio" name="A1_Q2d_Concurrence_cryptoactifs" value="Non">Non</label>
+            <label><input type="radio" name="A1_Q2d_Concurrence_cryptoactifs" value="Peut-être">Peut-être</label>
+          </div>
         </div>
         <div class="subq">
           <label class="qt">Autres&nbsp;:</label>
@@ -129,11 +151,23 @@
         <label class="qt">4. À votre avis, comment s'articulerait la MNBC (e-Dirham) avec la monnaie classique (fiduciaire et scripturale)&nbsp;?</label>
         <div class="subq">
           <label class="qt">La MNBC (e-Dirham) pourrait remplacer la monnaie classique&nbsp;?</label>
-          <textarea class="small" name="A1_Q4a_Remplacer"></textarea>
+          <div class="ynm">
+            <label><input type="radio" name="A1_Q4a_Remplacer" value="Oui">Oui</label>
+            <label><input type="radio" name="A1_Q4a_Remplacer" value="Non">Non</label>
+            <label><input type="radio" name="A1_Q4a_Remplacer" value="Peut-être">Peut-être</label>
+          </div>
         </div>
         <div class="subq">
           <label class="qt">La MNBC (e-Dirham) pourrait coexister avec la monnaie classique à moyen et à long terme&nbsp;?</label>
-          <textarea class="small" name="A1_Q4b_Coexister"></textarea>
+          <div class="ynm">
+            <label><input type="radio" name="A1_Q4b_Coexister" value="Oui">Oui</label>
+            <label><input type="radio" name="A1_Q4b_Coexister" value="Non">Non</label>
+            <label><input type="radio" name="A1_Q4b_Coexister" value="Peut-être">Peut-être</label>
+          </div>
+        </div>
+        <div class="subq">
+          <label class="qt">Autres remarques&nbsp;:</label>
+          <textarea class="small" name="A1_Q4c_Autres"></textarea>
         </div>
       </div>
     </section>
@@ -156,11 +190,23 @@
         <label class="qt">8. Ces mécanismes devraient-ils tenir compte des données suivantes&nbsp;:</label>
         <div class="subq">
           <label class="qt">Imposer des plafonds d'encours stricts en fixant des limites sur les montants de l'e-Dirham que chaque utilisateur pourra détenir ou échanger&nbsp;?</label>
-          <textarea class="small" name="A2_Q8a_Plafonds_encours"></textarea>
+          <div class="ynm">
+            <label><input type="radio" name="A2_Q8a_Plafonds_encours" value="Oui">Oui</label>
+            <label><input type="radio" name="A2_Q8a_Plafonds_encours" value="Non">Non</label>
+            <label><input type="radio" name="A2_Q8a_Plafonds_encours" value="Peut-être">Peut-être</label>
+          </div>
         </div>
         <div class="subq">
           <label class="qt">À votre avis, ces limites strictes de plafonds d'encours pourraient-elles éviter les risques de fuite massive des dépôts bancaires vers la MNBC (e-Dirham)&nbsp;?</label>
-          <textarea class="small" name="A2_Q8b_Fuite_depots"></textarea>
+          <div class="ynm">
+            <label><input type="radio" name="A2_Q8b_Fuite_depots" value="Oui">Oui</label>
+            <label><input type="radio" name="A2_Q8b_Fuite_depots" value="Non">Non</label>
+            <label><input type="radio" name="A2_Q8b_Fuite_depots" value="Peut-être">Peut-être</label>
+          </div>
+        </div>
+        <div class="subq">
+          <label class="qt">Autres remarques&nbsp;:</label>
+          <textarea class="small" name="A2_Q8c_Autres"></textarea>
         </div>
       </div>
       <div class="q">
@@ -224,19 +270,39 @@
         <textarea name="A5_Q20_Niveau_anonymat"></textarea>
         <div class="subq">
           <label class="qt">Se situer au juste milieu et adopter un anonymat conditionnel pour les transactions quotidiennes à faible montant et/ou lever l'anonymat pour les transactions importantes afin de respecter les réglementations. Qu'en pensez-vous&nbsp;?</label>
-          <textarea class="small" name="A5_Q20a_Anonymat_conditionnel"></textarea>
+          <div class="ynm">
+            <label><input type="radio" name="A5_Q20a_Anonymat_conditionnel" value="Oui">Oui</label>
+            <label><input type="radio" name="A5_Q20a_Anonymat_conditionnel" value="Non">Non</label>
+            <label><input type="radio" name="A5_Q20a_Anonymat_conditionnel" value="Peut-être">Peut-être</label>
+          </div>
         </div>
         <div class="subq">
           <label class="qt">Adopter un anonymat total comme pour celui de la monnaie classique. Dans ce cas, aucun suivi des transactions n'est effectué. Qu'en pensez-vous&nbsp;?</label>
-          <textarea class="small" name="A5_Q20b_Anonymat_total"></textarea>
+          <div class="ynm">
+            <label><input type="radio" name="A5_Q20b_Anonymat_total" value="Oui">Oui</label>
+            <label><input type="radio" name="A5_Q20b_Anonymat_total" value="Non">Non</label>
+            <label><input type="radio" name="A5_Q20b_Anonymat_total" value="Peut-être">Peut-être</label>
+          </div>
         </div>
         <div class="subq">
           <label class="qt">Adopter une transparence totale et, dans ce cas, toutes les transactions sont enregistrées, consultées et analysées, ce qui génère une confidentialité minimale pour l'usager. Qu'en pensez-vous&nbsp;?</label>
-          <textarea class="small" name="A5_Q20c_Transparence_totale"></textarea>
+          <div class="ynm">
+            <label><input type="radio" name="A5_Q20c_Transparence_totale" value="Oui">Oui</label>
+            <label><input type="radio" name="A5_Q20c_Transparence_totale" value="Non">Non</label>
+            <label><input type="radio" name="A5_Q20c_Transparence_totale" value="Peut-être">Peut-être</label>
+          </div>
         </div>
         <div class="subq">
           <label class="qt">La confidentialité des données financières des usagers doit s'inscrire dans le respect des cadres constitutionnels et juridiques comme le préconise la BAM. Qu'en pensez-vous&nbsp;?</label>
-          <textarea class="small" name="A5_Q20d_Cadre_juridique"></textarea>
+          <div class="ynm">
+            <label><input type="radio" name="A5_Q20d_Cadre_juridique" value="Oui">Oui</label>
+            <label><input type="radio" name="A5_Q20d_Cadre_juridique" value="Non">Non</label>
+            <label><input type="radio" name="A5_Q20d_Cadre_juridique" value="Peut-être">Peut-être</label>
+          </div>
+        </div>
+        <div class="subq">
+          <label class="qt">Autres remarques&nbsp;:</label>
+          <textarea class="small" name="A5_Q20e_Autres"></textarea>
         </div>
       </div>
       <div class="q">
