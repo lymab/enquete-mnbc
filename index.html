@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Guide d'entretiens — L'intégration de la cryptomonnaie dans le secteur bancaire marocain (MNBC)</title>
+<style>
+  :root{
+    --ink:#1a2332; --muted:#5a6a7e; --line:#dde4ec; --bg:#f4f6f9;
+    --card:#ffffff; --accent:#0f4c81; --accent-soft:#e8f0f8;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{font-family:Georgia,'Times New Roman',serif; background:var(--bg); color:var(--ink); line-height:1.6;}
+  .wrap{max-width:760px; margin:0 auto; padding:2rem 1.25rem 4rem;}
+  header.card{border-top:4px solid var(--accent);}
+  .card{background:var(--card); border:1px solid var(--line); border-radius:10px; padding:1.75rem; margin-bottom:1.25rem;}
+  h1{font-size:1.4rem; line-height:1.35; margin-bottom:.75rem; color:var(--accent);}
+  .sub{color:var(--muted); font-size:.95rem;}
+  .sub b{color:var(--ink);}
+  h2{font-size:1.02rem; letter-spacing:.02em; color:var(--accent);
+     border-bottom:1px solid var(--line); padding-bottom:.5rem; margin-bottom:1.1rem;}
+  .q{margin-bottom:1.35rem;}
+  .q:last-child{margin-bottom:0;}
+  label.qt{display:block; font-weight:bold; margin-bottom:.45rem; font-size:.97rem;}
+  .subq{margin:.6rem 0 .9rem 1rem; padding-left:.9rem; border-left:3px solid var(--accent-soft);}
+  .subq label.qt{font-weight:normal; font-style:italic;}
+  textarea, input[type=text]{
+    width:100%; padding:.65rem .75rem; border:1px solid var(--line); border-radius:6px;
+    font-family:inherit; font-size:.95rem; color:var(--ink); background:#fcfdfe;
+  }
+  textarea{min-height:88px; resize:vertical;}
+  textarea.small{min-height:56px;}
+  textarea:focus, input:focus{outline:2px solid var(--accent-soft); border-color:var(--accent);}
+  .likert{display:flex; flex-wrap:wrap; gap:.4rem; margin-bottom:.6rem;}
+  .likert label{
+    flex:1 1 110px; border:1px solid var(--line); border-radius:6px; padding:.5rem .6rem;
+    font-size:.88rem; text-align:center; cursor:pointer; background:#fcfdfe;
+  }
+  .likert input{margin-right:.35rem;}
+  .likert label:has(input:checked){background:var(--accent-soft); border-color:var(--accent); font-weight:bold;}
+  .req{color:#b3392f;}
+  button{
+    display:block; width:100%; background:var(--accent); color:#fff; border:none; border-radius:8px;
+    padding:.95rem; font-size:1.05rem; font-family:inherit; cursor:pointer;
+  }
+  button:hover{background:#0c3d68;}
+  .notice{font-size:.85rem; color:var(--muted); margin-top:1rem; text-align:center;}
+  .merci{display:none; text-align:center; padding:3rem 1.5rem;}
+  .merci h1{margin-bottom:1rem;}
+  footer{text-align:center; color:var(--muted); font-size:.8rem; margin-top:2rem;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="card">
+    <h1>Guide d'entretiens — « L'intégration de la cryptomonnaie dans le secteur bancaire marocain : les enjeux, les défis et la proposition de la solution monnaie numérique (MNBC) appuyée par la technologie de la Blockchain »</h1>
+    <p class="sub">
+      Bonjour,<br><br>
+      Dans le cadre de ma thèse doctorale, je mène une série d'entretiens au sujet de :
+      «&nbsp;L'intégration de la cryptomonnaie dans le secteur bancaire marocain : les enjeux, les défis et la
+      proposition de la solution monnaie numérique (MNBC) appuyée par la technologie de la Blockchain&nbsp;».<br><br>
+      Je vous prie de bien vouloir m'accorder un peu de votre temps pour cet entretien en développant et en vous
+      exprimant librement selon les questions posées.<br><br>
+      Par ailleurs, je vous rassure que vos données personnelles ne seront utilisées que dans un cadre strictement académique.<br><br>
+      Merci pour votre collaboration.<br>
+      <b>Mohamed AIT ALI</b>
+    </p>
+  </header>
+
+  <form id="enquete" action="https://formsubmit.co/mohamedchrif1971@gmail.com" method="POST">
+    <input type="hidden" name="_subject" value="[Entretien MNBC] Nouvelle réponse — Segment 1">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_next" value="https://lymab.github.io/enquete-mnbc/?merci=1">
+    <input type="text" name="_honey" style="display:none">
+
+    <section class="card">
+      <h2>Identification</h2>
+      <div class="q">
+        <label class="qt">Institution / organisme <span class="req">*</span></label>
+        <input type="text" name="Institution" required>
+      </div>
+      <div class="q">
+        <label class="qt">Fonction occupée <span class="req">*</span></label>
+        <input type="text" name="Fonction" required>
+      </div>
+      <div class="q">
+        <label class="qt">Adresse e-mail (facultatif, pour un éventuel échange complémentaire)</label>
+        <input type="text" name="Email">
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Axe principal 1 : Enjeux stratégiques et souveraineté monétaire</h2>
+      <div class="q">
+        <label class="qt">1. Selon vous, l'introduction de la MNBC (e-Dirham) est un projet qui répond davantage à la volonté de l'État marocain et des institutions monétaires nationales pour moderniser le système de paiement et répondre aux exigences de souveraineté face à la concurrence des cryptomonnaies (cryptoactifs)&nbsp;?</label>
+        <textarea name="A1_Q1_Souverainete"></textarea>
+      </div>
+      <div class="q">
+        <label class="qt">2. À votre avis, quelles sont les principales raisons qui poussent la BAM à explorer le projet de la MNBC (e-Dirham)&nbsp;?</label>
+        <div class="subq">
+          <label class="qt">La modernisation du système de paiement&nbsp;?</label>
+          <textarea class="small" name="A1_Q2a_Modernisation"></textarea>
+        </div>
+        <div class="subq">
+          <label class="qt">La réduction des coûts des transactions&nbsp;?</label>
+          <textarea class="small" name="A1_Q2b_Reduction_couts"></textarea>
+        </div>
+        <div class="subq">
+          <label class="qt">L'encadrement des flux&nbsp;?</label>
+          <textarea class="small" name="A1_Q2c_Encadrement_flux"></textarea>
+        </div>
+        <div class="subq">
+          <label class="qt">Faire face à la concurrence des cryptoactifs&nbsp;?</label>
+          <textarea class="small" name="A1_Q2d_Concurrence_cryptoactifs"></textarea>
+        </div>
+        <div class="subq">
+          <label class="qt">Autres&nbsp;:</label>
+          <textarea class="small" name="A1_Q2e_Autres"></textarea>
+        </div>
+      </div>
+      <div class="q">
+        <label class="qt">3. À votre avis, en quoi l'introduction d'une MNBC (e-Dirham) contribuerait significativement à réduire la dépendance vis-à-vis des plateformes de paiement étrangères&nbsp;?</label>
+        <textarea name="A1_Q3_Dependance_plateformes"></textarea>
+      </div>
+      <div class="q">
+        <label class="qt">4. À votre avis, comment s'articulerait la MNBC (e-Dirham) avec la monnaie classique (fiduciaire et scripturale)&nbsp;?</label>
+        <div class="subq">
+          <label class="qt">La MNBC (e-Dirham) pourrait remplacer la monnaie classique&nbsp;?</label>
+          <textarea class="small" name="A1_Q4a_Remplacer"></textarea>
+        </div>
+        <div class="subq">
+          <label class="qt">La MNBC (e-Dirham) pourrait coexister avec la monnaie classique à moyen et à long terme&nbsp;?</label>
+          <textarea class="small" name="A1_Q4b_Coexister"></textarea>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Axe principal 2 : L'impact de la MNBC (e-Dirham) sur le système bancaire et financier</h2>
+      <div class="q">
+        <label class="qt">5. En rapport avec la question de la désintermédiation bancaire, pensez-vous que l'accès des citoyens à la MNBC (e-Dirham) risquerait de fragiliser les dépôts des banques commerciales&nbsp;?</label>
+        <textarea name="A2_Q5_Fragiliser_depots"></textarea>
+      </div>
+      <div class="q">
+        <label class="qt">6. Avec l'introduction de la MNBC (e-Dirham), le modèle d'affaires classique des banques commerciales marocaines serait-il remis en question&nbsp;? À votre avis, comment ces banques perçoivent-elles le nouveau modèle d'affaires lié à la MNBC (e-Dirham) et comment vont-elles réagir&nbsp;?</label>
+        <textarea name="A2_Q6_Modele_affaires"></textarea>
+      </div>
+      <div class="q">
+        <label class="qt">7. En rapport avec la stabilité monétaire, quels sont à votre avis les mécanismes les plus pertinents que doivent imposer les autorités monétaires marocaines pour sauvegarder la stabilité monétaire après l'introduction de la MNBC (e-Dirham)&nbsp;?</label>
+        <textarea name="A2_Q7_Mecanismes_stabilite"></textarea>
+      </div>
+      <div class="q">
+        <label class="qt">8. Ces mécanismes devraient-ils tenir compte des données suivantes&nbsp;:</label>
+        <div class="subq">
+          <label class="qt">Imposer des plafonds d'encours stricts en fixant des limites sur les montants de l'e-Dirham que chaque utilisateur pourra détenir ou échanger&nbsp;?</label>
+          <textarea class="small" name="A2_Q8a_Plafonds_encours"></textarea>
+        </div>
+        <div class="subq">
+          <label class="qt">À votre avis, ces limites strictes de plafonds d'encours pourraient-elles éviter les risques de fuite massive des dépôts bancaires vers la MNBC (e-Dirham)&nbsp;?</label>
+          <textarea class="small" name="A2_Q8b_Fuite_depots"></textarea>
+        </div>
+      </div>
+      <div class="q">
+        <label class="qt">9. Que pensez-vous de cette affirmation : l'e-Dirham est un simple moyen de paiement et non un produit de placement. De ce fait, il ne génère aucun intérêt et, par conséquent, il est moins attractif que les dépôts bancaires classiques pour stocker de la valeur.</label>
+        <textarea name="A2_Q9_Moyen_paiement_non_placement"></textarea>
+      </div>
+      <div class="q">
+        <label class="qt">10. La BAM et les autorités monétaires marocaines devront-elles mettre en place des procédés de contrôle et des audits réguliers pour le projet MNBC (e-Dirham), dans le but de surveiller la vélocité et le volume des transactions et d'ajuster les paramètres en temps réel en cas de choc sur la liquidité&nbsp;?</label>
+        <textarea name="A2_Q10_Controles_audits"></textarea>
+      </div>
+      <div class="q">
+        <label class="qt">11. En cas d'introduction de la MNBC (e-Dirham), la BAM ne distribuera pas directement l'e-Dirham aux citoyens mais le système fonctionnera via les banques commerciales, qui joueront le rôle de tiers de confiance pour gérer le portefeuille des utilisateurs (wallets). Qu'en pensez-vous&nbsp;?</label>
+        <textarea name="A2_Q11_Distribution_banques"></textarea>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Axe principal 3 : La MNBC (e-Dirham), l'inclusion financière et la digitalisation</h2>
+      <div class="q">
+        <label class="qt">12. Pensez-vous que le Maroc est caractérisé par une forte circulation de liquidité et que la MNBC (e-Dirham) contribuera à réduire ce phénomène&nbsp;?</label>
+        <textarea name="A3_Q12_Circulation_liquidite"></textarea>
+      </div>
+      <div class="q">
+        <label class="qt">13. À votre avis, quels leviers la MNBC (e-Dirham) va-t-elle activer afin de bancariser les populations non intégrées dans le système bancaire classique, notamment dans les zones rurales et défavorisées&nbsp;?</label>
+        <textarea name="A3_Q13_Bancarisation"></textarea>
+      </div>
+      <div class="q">
+        <label class="qt">14. En lien avec la fracture numérique, comment, à votre avis, surmonter le défi de l'analphabétisation numérique des zones rurales et défavorisées afin d'assurer une meilleure intégration de la MNBC (e-Dirham)&nbsp;?</label>
+        <textarea name="A3_Q14_Fracture_numerique"></textarea>
+      </div>
+      <div class="q">
+        <label class="qt">15. Pensez-vous qu'en termes d'interopérabilité, la MNBC (e-Dirham) sera interopérable avec des solutions de paiement mobile déjà existantes (m-wallets) au Maroc&nbsp;? Et les blockchains étrangères&nbsp;?</label>
+        <textarea name="A3_Q15_Interoperabilite"></textarea>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Axe principal 4 : La MNBC (e-Dirham), la régulation, la gestion des risques et la concurrence face aux cryptoactifs</h2>
+      <div class="q">
+        <label class="qt">16. Que pensez-vous de l'essor des cryptoactifs et comment le projet de loi sur les cryptoactifs en cours d'adoption va-t-il s'articuler avec la mise en place de la MNBC (e-Dirham)&nbsp;?</label>
+        <textarea name="A4_Q16_Cryptoactifs_loi"></textarea>
+      </div>
+      <div class="q">
+        <label class="qt">17. Concernant le contrôle des changes, le Maroc appliquera-t-il, à votre avis, une réglementation stricte sur les changes en lien avec la MNBC (e-Dirham)&nbsp;?</label>
+        <textarea name="A4_Q17_Controle_changes"></textarea>
+      </div>
+      <div class="q">
+        <label class="qt">18. Et comment l'e-Dirham pourra-t-il permettre de renforcer ou d'assouplir le contrôle des flux des capitaux transfrontaliers&nbsp;?</label>
+        <textarea name="A4_Q18_Flux_transfrontaliers"></textarea>
+      </div>
+      <div class="q">
+        <label class="qt">19. En lien avec la cybersécurité et la résilience du système bancaire marocain, quelles sont les garanties techniques nécessaires pour se prémunir contre les cyberattaques et les fraudes&nbsp;?</label>
+        <textarea name="A4_Q19_Cybersecurite"></textarea>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Axe principal 5 : L'acceptabilité et les perspectives d'avenir de la MNBC (e-Dirham)</h2>
+      <div class="q">
+        <label class="qt">20. À votre avis, et concernant la confidentialité et le respect de la vie privée de l'usager, quel serait le niveau de l'anonymat à adopter pour assurer une meilleure acceptation de la MNBC (e-Dirham)&nbsp;?</label>
+        <textarea name="A5_Q20_Niveau_anonymat"></textarea>
+        <div class="subq">
+          <label class="qt">Se situer au juste milieu et adopter un anonymat conditionnel pour les transactions quotidiennes à faible montant et/ou lever l'anonymat pour les transactions importantes afin de respecter les réglementations. Qu'en pensez-vous&nbsp;?</label>
+          <textarea class="small" name="A5_Q20a_Anonymat_conditionnel"></textarea>
+        </div>
+        <div class="subq">
+          <label class="qt">Adopter un anonymat total comme pour celui de la monnaie classique. Dans ce cas, aucun suivi des transactions n'est effectué. Qu'en pensez-vous&nbsp;?</label>
+          <textarea class="small" name="A5_Q20b_Anonymat_total"></textarea>
+        </div>
+        <div class="subq">
+          <label class="qt">Adopter une transparence totale et, dans ce cas, toutes les transactions sont enregistrées, consultées et analysées, ce qui génère une confidentialité minimale pour l'usager. Qu'en pensez-vous&nbsp;?</label>
+          <textarea class="small" name="A5_Q20c_Transparence_totale"></textarea>
+        </div>
+        <div class="subq">
+          <label class="qt">La confidentialité des données financières des usagers doit s'inscrire dans le respect des cadres constitutionnels et juridiques comme le préconise la BAM. Qu'en pensez-vous&nbsp;?</label>
+          <textarea class="small" name="A5_Q20d_Cadre_juridique"></textarea>
+        </div>
+      </div>
+      <div class="q">
+        <label class="qt">21. Par rapport au calendrier de la réalisation et de la maturité du projet MNBC (e-Dirham), quelles seraient à votre avis les prochaines étapes concrètes et l'horizon du déploiement : soit en 2027, ou en 2028, ou autre&nbsp;?</label>
+        <div class="likert">
+          <label><input type="radio" name="A5_Q21_Horizon" value="2027">2027</label>
+          <label><input type="radio" name="A5_Q21_Horizon" value="2028">2028</label>
+          <label><input type="radio" name="A5_Q21_Horizon" value="Autre">Autre</label>
+        </div>
+        <textarea class="small" name="A5_Q21_Etapes_concretes" placeholder="Prochaines étapes concrètes…"></textarea>
+      </div>
+      <div class="q">
+        <label class="qt">22. Pensez-vous que le Maroc pourrait devenir un hub pour l'Afrique en termes de mise en place de la MNBC et de la Blockchain&nbsp;?</label>
+        <textarea name="A5_Q22_Hub_Afrique"></textarea>
+      </div>
+      <div class="q">
+        <label class="qt">23. Avez-vous d'autres commentaires à ajouter avant de conclure&nbsp;?</label>
+        <textarea name="A5_Q23_Autres_commentaires"></textarea>
+      </div>
+    </section>
+
+    <button type="submit">Envoyer mes réponses</button>
+    <p class="notice">Vos réponses sont transmises directement au chercheur (Mohamed AIT ALI) et ne sont utilisées que dans un cadre strictement académique.</p>
+  </form>
+
+  <div class="merci card" id="merci">
+    <h1>Merci pour votre collaboration</h1>
+    <p>Vos réponses ont bien été transmises au chercheur.<br>
+    Votre contribution est précieuse pour cette recherche doctorale sur la MNBC (e-Dirham).</p>
+  </div>
+
+  <footer>Recherche doctorale — Mohamed AIT ALI · 2026</footer>
+</div>
+
+<script>
+  if (new URLSearchParams(location.search).get('merci') === '1') {
+    document.getElementById('enquete').style.display = 'none';
+    document.querySelector('header.card').style.display = 'none';
+    document.getElementById('merci').style.display = 'block';
+  }
+</script>
+</body>
+</html>
